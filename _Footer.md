@@ -1,0 +1,1 @@
+Template of a great project starter
